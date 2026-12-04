@@ -1,4 +1,4 @@
-## calculator-Project
+## Calculator-Project
  
 <div align="center">
 
