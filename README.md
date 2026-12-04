@@ -126,7 +126,7 @@ Calculator/
 
   <!-- Add your screenshot path below -->
 
-  <img src="screenshots/calculator.png" alt="Calculator Screenshot" width="80%" />
+  <img src="Screenshot 2026-12-04 104220.png" alt="Calculator Screenshot" width="80%" />
 
 </div>
 
