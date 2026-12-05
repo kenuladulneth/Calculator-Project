@@ -116,6 +116,10 @@ Calculator/
   You can also use the Live Server extension in Visual Studio Code.
 </p>
 
+<h3>4. Project Demo Link</h3>
+<p>
+https://kenuladulneth.github.io/Calculator-Project/
+</p>
 ---
 
 <h2>📸 Screenshots</h2>
