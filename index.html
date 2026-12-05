@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculator</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="flex items-center justify-center p-4">
+  <main class="panel w-full max-w-sm rounded-3xl p-5">
+    <div class="display rounded-2xl px-4 py-5 mb-4 text-right overflow-hidden">
+      <div id="history" class="muted h-6 text-sm truncate"></div>
+      <div id="screen" class="text-5xl font-semibold tracking-tight truncate" aria-live="polite">0</div>
+    </div>
+    <div id="keys" class="grid grid-cols-4 gap-3 text-2xl font-medium">
+      <button class="btn fn h-16 rounded-2xl" data-action="clear">AC</button>
+      <button class="btn fn h-16 rounded-2xl" data-action="sign">±</button>
+      <button class="btn fn h-16 rounded-2xl" data-action="percent">%</button>
+      <button class="btn op h-16 rounded-2xl" data-op="/">÷</button>
+
+      <button class="btn h-16 rounded-2xl" data-num="7">7</button>
+      <button class="btn h-16 rounded-2xl" data-num="8">8</button>
+      <button class="btn h-16 rounded-2xl" data-num="9">9</button>
+      <button class="btn op h-16 rounded-2xl" data-op="*">×</button>
+
+      <button class="btn h-16 rounded-2xl" data-num="4">4</button>
+      <button class="btn h-16 rounded-2xl" data-num="5">5</button>
+      <button class="btn h-16 rounded-2xl" data-num="6">6</button>
+      <button class="btn op h-16 rounded-2xl" data-op="-">−</button>
+
+      <button class="btn h-16 rounded-2xl" data-num="1">1</button>
+      <button class="btn h-16 rounded-2xl" data-num="2">2</button>
+      <button class="btn h-16 rounded-2xl" data-num="3">3</button>
+      <button class="btn op h-16 rounded-2xl" data-op="+">+</button>
+
+      <button class="btn h-16 rounded-2xl" data-action="back" aria-label="Backspace">⌫</button>
+      <button class="btn h-16 rounded-2xl" data-num="0">0</button>
+      <button class="btn h-16 rounded-2xl" data-action="dot">.</button>
+      <button class="btn op h-16 rounded-2xl" data-action="equals">=</button>
+    </div>
+    <p class="muted text-xs text-center mt-4">Keyboard works too: digits, + − * /, Enter, Backspace, Esc</p>
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>
